@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Anime Store - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="min-h-screen">
+      <!-- Header -->
+      <header class="header">
+        <div class="container">
+          <div class="header-inner">
+            <a href="./index.html" class="logo">
+              <div class="logo-icon">☆</div>
+              <span class="logo-text">ANIME STORE</span>
+            </a>
+            <nav class="nav">
+              <a href="./index.html">Home</a>
+              <a href="./products.html">Shop</a>
+              <a href="./cart.html">Cart</a>
+            </nav>
+            <div class="header-actions">
+              <button class="icon-button" title="Search">
+                🔍
+              </button>
+              <button class="icon-button" title="Wishlist" style="position: relative">
+                ❤️
+                <!-- Static badge example -->
+                <!-- <span class="badge badge-wishlist">2</span> -->
+              </button>
+              <a href="./cart.html" class="icon-button" style="position: relative" title="Cart">
+                🛒
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              <span class="hero-highlight">Unleash Your</span><br />
+              <span>Anime Passion</span>
+            </h1>
+            <p class="hero-subtitle">
+              Discover exclusive merchandise from your favorite anime series. Premium quality, authentic designs.
+            </p>
+            <div class="hero-actions">
+              <a href="./products.html" class="btn btn-primary btn-lg">
+                Shop Now
+              </a>
+              <a href="./products.html" class="btn btn-outline btn-lg">
+                Browse Categories
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="section section-bordered">
+        <div class="container">
+          <div class="features-grid">
+            <div class="feature">
+              <div class="feature-icon feature-icon-orange">★</div>
+              <div>
+                <h3 class="feature-title">Premium Quality</h3>
+                <p class="feature-text">
+                  Officially licensed merchandise with the highest quality standards.
+                </p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon feature-icon-purple">⚡</div>
+              <div>
+                <h3 class="feature-title">Fast Shipping</h3>
+                <p class="feature-text">
+                  Get your favorite items delivered quickly to your doorstep.
+                </p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon feature-icon-orange">📈</div>
+              <div>
+                <h3 class="feature-title">Latest Releases</h3>
+                <p class="feature-text">
+                  Stay updated with the newest merchandise from popular anime.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Anime -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Popular Anime Series</h2>
+          <div class="anime-grid">
+            <a href="./products.html" class="anime-card">Naruto</a>
+            <a href="./products.html" class="anime-card">One Piece</a>
+            <a href="./products.html" class="anime-card">Attack on Titan</a>
+            <a href="./products.html" class="anime-card">My Hero Academia</a>
+            <a href="./products.html" class="anime-card">Demon Slayer</a>
+            <a href="./products.html" class="anime-card">Jujutsu Kaisen</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="section section-muted">
+        <div class="container">
+          <div class="flex-between mb-6">
+            <h2 class="section-title">Featured Products</h2>
+            <a href="./products.html" class="btn btn-ghost">
+              View All →
+            </a>
+          </div>
+
+          <div class="products-grid">
+            <!-- Example static product cards -->
+            <a href="./product.html" class="card">
+              <div class="image-square">
+                <img
+                  src="https://images.unsplash.com/photo-1769479027867-817973e429af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+                  alt="Anime Ninja Action Figure"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">Demon Slayer</p>
+                <h3 class="card-title">Limited Edition Tanjiro Figure</h3>
+                <div class="flex-between">
+                  <span class="card-price">$49.99</span>
+                  <button class="btn btn-primary btn-sm">Add to Cart</button>
+                </div>
+              </div>
+            </a>
+
+            <a href="./product.html" class="card">
+              <div class="image-square">
+                <img
+                  src="https://images.unsplash.com/photo-1662103627854-ae7551d1eddb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+                  alt="Akatsuki Graphic T-Shirt"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">Jujutsu Kaisen</p>
+                <h3 class="card-title">Gojo Satoru Hoodie</h3>
+                <div class="flex-between">
+                  <span class="card-price">$39.99</span>
+                  <button class="btn btn-primary btn-sm">Add to Cart</button>
+                </div>
+              </div>
+            </a>
+
+            <a href="./product.html" class="card">
+              <div class="image-square">
+                <img
+                  src="https://images.unsplash.com/photo-1643560413634-edc1135c7e4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+                  alt="Anime Wall Art Poster"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">Naruto</p>
+                <h3 class="card-title">Akatsuki Cloud T‑Shirt</h3>
+                <div class="flex-between">
+                  <span class="card-price">$24.99</span>
+                  <button class="btn btn-primary btn-sm">Add to Cart</button>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
+

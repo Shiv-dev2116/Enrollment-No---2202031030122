@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Anime Store - Cart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="min-h-screen">
+      <!-- Header -->
+      <header class="header">
+        <div class="container">
+          <div class="header-inner">
+            <a href="./index.html" class="logo">
+              <div class="logo-icon">☆</div>
+              <span class="logo-text">ANIME STORE</span>
+            </a>
+            <nav class="nav">
+              <a href="./index.html">Home</a>
+              <a href="./products.html">Shop</a>
+              <a href="./cart.html">Cart</a>
+            </nav>
+            <div class="header-actions">
+              <button class="icon-button" title="Search">
+                🔍
+              </button>
+              <button class="icon-button" title="Wishlist" style="position: relative">
+                ❤️
+              </button>
+              <a href="./cart.html" class="icon-button" style="position: relative" title="Cart">
+                🛒
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="section">
+          <div class="container">
+            <div class="mb-6">
+              <h1 class="text-5xl mb-2">
+                <span class="hero-highlight">Shopping Cart</span>
+              </h1>
+              <p class="muted">2 items in cart</p>
+            </div>
+
+            <!-- Cart with items (static) -->
+            <div class="cart-layout">
+              <!-- Items -->
+              <div class="stack">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="cart-item">
+                      <a href="./product.html" class="cart-item-image">
+                        <img src="https://via.placeholder.com/200x200?text=Tanjiro+Figure" alt="Tanjiro Figure" />
+                      </a>
+                      <div class="cart-item-main">
+                        <a href="./product.html">
+                          <h3 class="mb-2">Limited Edition Tanjiro Kamado Figure</h3>
+                        </a>
+                        <p class="cart-item-meta">Demon Slayer • Figures</p>
+                        <p class="cart-item-price">$49.99</p>
+                      </div>
+                      <div class="cart-item-controls">
+                        <button class="btn-ghost text-sm" title="Remove item">
+                          🗑
+                        </button>
+                        <div class="qty-controls">
+                          <button class="btn-qty">-</button>
+                          <span class="qty-display">1</span>
+                          <button class="btn-qty">+</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card">
+                  <div class="card-body">
+                    <div class="cart-item">
+                      <a href="./product.html" class="cart-item-image">
+                        <img src="https://via.placeholder.com/200x200?text=Gojo+Hoodie" alt="Gojo Hoodie" />
+                      </a>
+                      <div class="cart-item-main">
+                        <a href="./product.html">
+                          <h3 class="mb-2">Gojo Satoru Oversized Hoodie</h3>
+                        </a>
+                        <p class="cart-item-meta">Jujutsu Kaisen • Hoodies</p>
+                        <p class="cart-item-price">$44.99</p>
+                      </div>
+                      <div class="cart-item-controls">
+                        <button class="btn-ghost text-sm" title="Remove item">
+                          🗑
+                        </button>
+                        <div class="qty-controls">
+                          <button class="btn-qty">-</button>
+                          <span class="qty-display">1</span>
+                          <button class="btn-qty">+</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Summary -->
+              <div class="card order-summary">
+                <div class="card-body">
+                  <h2 class="text-2xl mb-4">Order Summary</h2>
+
+                  <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$94.98</span>
+                  </div>
+                  <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>$5.99</span>
+                  </div>
+                  <div class="summary-row">
+                    <span>Tax</span>
+                    <span>$9.50</span>
+                  </div>
+
+                  <div class="separator"></div>
+
+                  <div class="summary-total">
+                    <span>Total</span>
+                    <span>$110.47</span>
+                  </div>
+
+                  <p class="muted-sm text-center mb-4">
+                    Add $-44.98 more for free shipping!
+                  </p>
+
+                  <a href="./checkout.html" class="btn btn-primary btn-lg btn-full">
+                    Proceed to Checkout
+                  </a>
+                  <a href="./products.html" class="btn btn-ghost btn-full mt-2">
+                    Continue Shopping
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Empty cart example (commented) -->
+            <!--
+            <div class="text-center mt-12">
+              <div class="empty-state-icon">🛒</div>
+              <h2 class="text-3xl mb-2">Your cart is empty</h2>
+              <p class="muted mb-4">
+                Add some awesome anime merchandise to get started!
+              </p>
+              <a href="./products.html" class="btn btn-primary">
+                Start Shopping
+              </a>
+            </div>
+            -->
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
+

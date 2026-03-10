@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Anime Store - Product Detail</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="min-h-screen">
+      <!-- Header -->
+      <header class="header">
+        <div class="container">
+          <div class="header-inner">
+            <a href="./index.html" class="logo">
+              <div class="logo-icon">☆</div>
+              <span class="logo-text">ANIME STORE</span>
+            </a>
+            <nav class="nav">
+              <a href="./index.html">Home</a>
+              <a href="./products.html">Shop</a>
+              <a href="./cart.html">Cart</a>
+            </nav>
+            <div class="header-actions">
+              <button class="icon-button" title="Search">
+                🔍
+              </button>
+              <button class="icon-button" title="Wishlist" style="position: relative">
+                ❤️
+              </button>
+              <a href="./cart.html" class="icon-button" style="position: relative" title="Cart">
+                🛒
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="section">
+          <div class="container">
+            <button class="btn-link" onclick="history.back()">
+              ← Back
+            </button>
+
+            <div class="two-col mt-6">
+              <!-- Image -->
+              <div>
+                <div class="card">
+                  <div class="image-square">
+                    <img src="https://via.placeholder.com/600x600?text=Tanjiro+Figure" alt="Tanjiro Figure" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Info -->
+              <div class="stack">
+                <span class="chip">Demon Slayer</span>
+
+                <h1 class="text-4xl mt-2">
+                  Limited Edition Tanjiro Kamado Figure
+                </h1>
+
+                <div class="flex gap-2 mt-2">
+                  <div class="stars">
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-empty">★</span>
+                  </div>
+                  <span class="rating-text">(4.5 rating)</span>
+                </div>
+
+                <p class="text-3xl card-price mt-4">
+                  $49.99
+                </p>
+
+                <p class="muted mt-4">
+                  High‑quality PVC figure of Tanjiro Kamado in his battle stance. Intricate detailing and vibrant
+                  colors make this a must‑have collectible for Demon Slayer fans.
+                </p>
+
+                <div class="stack mt-4">
+                  <div class="flex gap-2 text-sm muted">
+                    <span>📦 Category:&nbsp;</span>
+                    <span>Figures</span>
+                  </div>
+                  <div class="flex gap-2 text-sm muted">
+                    <span>🛡 Stock:&nbsp;</span>
+                    <span>In stock</span>
+                  </div>
+                  <div class="flex gap-2 text-sm muted">
+                    <span>🚚 Shipping:&nbsp;</span>
+                    <span>Free shipping on orders over $50</span>
+                  </div>
+                </div>
+
+                <!-- Quantity + actions (static UI) -->
+                <div class="mt-6">
+                  <span class="muted-sm">Quantity:</span>
+                  <div class="qty-controls mt-2">
+                    <button class="btn-qty">-</button>
+                    <span class="qty-display">1</span>
+                    <button class="btn-qty">+</button>
+                  </div>
+                </div>
+
+                <div class="flex gap-2 mt-6">
+                  <button class="btn btn-primary btn-lg btn-full">
+                    🛒 Add to Cart
+                  </button>
+                  <button class="btn btn-outline btn-lg" title="Add to wishlist">
+                    ❤️
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Related products -->
+            <section class="mt-8">
+              <h2 class="text-3xl mb-4">More from Demon Slayer</h2>
+              <div class="products-grid-4">
+                <a href="./product.html" class="card">
+                  <div class="image-square">
+                    <img src="https://via.placeholder.com/400x400?text=Nezuko+Figure" alt="Nezuko Figure" />
+                  </div>
+                  <div class="card-body">
+                    <p class="card-meta">Figures</p>
+                    <h3 class="card-title">Nezuko Kamado Figure</h3>
+                    <p class="card-price">$39.99</p>
+                  </div>
+                </a>
+                <a href="./product.html" class="card">
+                  <div class="image-square">
+                    <img src="https://via.placeholder.com/400x400?text=Zenitsu+Keychain" alt="Zenitsu Keychain" />
+                  </div>
+                  <div class="card-body">
+                    <p class="card-meta">Accessories</p>
+                    <h3 class="card-title">Zenitsu Keychain</h3>
+                    <p class="card-price">$9.99</p>
+                  </div>
+                </a>
+                <a href="./product.html" class="card">
+                  <div class="image-square">
+                    <img src="https://via.placeholder.com/400x400?text=Hashira+Poster" alt="Hashira Poster" />
+                  </div>
+                  <div class="card-body">
+                    <p class="card-meta">Posters</p>
+                    <h3 class="card-title">Hashira Group Poster</h3>
+                    <p class="card-price">$14.99</p>
+                  </div>
+                </a>
+                <a href="./product.html" class="card">
+                  <div class="image-square">
+                    <img src="https://via.placeholder.com/400x400?text=Demon+Slayer+Hoodie" alt="Demon Slayer Hoodie" />
+                  </div>
+                  <div class="card-body">
+                    <p class="card-meta">Hoodies</p>
+                    <h3 class="card-title">Corps Uniform Hoodie</h3>
+                    <p class="card-price">$44.99</p>
+                  </div>
+                </a>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
+

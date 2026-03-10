@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Anime Store - Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="min-h-screen">
+      <!-- Header -->
+      <header class="header">
+        <div class="container">
+          <div class="header-inner">
+            <a href="./index.html" class="logo">
+              <div class="logo-icon">☆</div>
+              <span class="logo-text">ANIME STORE</span>
+            </a>
+            <nav class="nav">
+              <a href="./index.html">Home</a>
+              <a href="./products.html">Shop</a>
+              <a href="./cart.html">Cart</a>
+            </nav>
+            <div class="header-actions">
+              <button class="icon-button" title="Search">
+                🔍
+              </button>
+              <button class="icon-button" title="Wishlist" style="position: relative">
+                ❤️
+              </button>
+              <a href="./cart.html" class="icon-button" style="position: relative" title="Cart">
+                🛒
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="section">
+          <div class="container">
+            <!-- Header -->
+            <div class="mb-6">
+              <h1 class="text-5xl mb-2">
+                <span class="hero-highlight">Shop All Products</span>
+              </h1>
+              <p class="muted">
+                12 products found
+              </p>
+            </div>
+
+            <!-- Filters (static UI) -->
+            <div class="filters">
+              <select class="filter-select">
+                <option>All Anime</option>
+                <option>Naruto</option>
+                <option>One Piece</option>
+                <option>Demon Slayer</option>
+                <option>Attack on Titan</option>
+              </select>
+
+              <select class="filter-select">
+                <option>All Categories</option>
+                <option>Figures</option>
+                <option>Hoodies</option>
+                <option>T‑Shirts</option>
+                <option>Posters</option>
+              </select>
+
+              <select class="filter-select">
+                <option>Featured</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Highest Rated</option>
+              </select>
+            </div>
+
+            <!-- Products Grid (static examples) -->
+            <div class="products-grid-4">
+              <div class="card">
+                <a href="./product.html">
+                  <div class="image-square">
+                    <img
+                      src="https://images.unsplash.com/photo-1769479027867-817973e429af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+                      alt="Anime Ninja Action Figure"
+                    />
+                  </div>
+                </a>
+                <div class="card-body">
+                  <p class="card-meta">Naruto • Figures</p>
+                  <a href="./product.html">
+                    <h3 class="card-title">Naruto Uzumaki PVC Figure</h3>
+                  </a>
+                  <div class="stars">
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-empty">★</span>
+                    <span class="rating-text">(4.5)</span>
+                  </div>
+                  <div class="flex-between">
+                    <span class="card-price">$34.99</span>
+                    <button class="btn btn-primary btn-sm" title="Add to cart">
+                      🛒
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <a href="./product.html">
+                  <div class="image-square">
+                    <img
+                      src="https://images.unsplash.com/photo-1635131695955-ce4d071a5211?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+                      alt="Survey Corps Hoodie"
+                    />
+                  </div>
+                </a>
+                <div class="card-body">
+                  <p class="card-meta">Jujutsu Kaisen • Hoodies</p>
+                  <a href="./product.html">
+                    <h3 class="card-title">Gojo Satoru Oversized Hoodie</h3>
+                  </a>
+                  <div class="stars">
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="rating-text">(5.0)</span>
+                  </div>
+                  <div class="flex-between">
+                    <span class="card-price">$44.99</span>
+                    <button class="btn btn-primary btn-sm" title="Add to cart">
+                      🛒
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <a href="./product.html">
+                  <div class="image-square">
+                    <img
+                      src="https://images.unsplash.com/photo-1658270600988-7e6a66ed253e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+                      alt="Samurai Warrior Figure"
+                    />
+                  </div>
+                </a>
+                <div class="card-body">
+                  <p class="card-meta">Demon Slayer • Collectibles</p>
+                  <a href="./product.html">
+                    <h3 class="card-title">Tanjiro Nichirin Sword Replica</h3>
+                  </a>
+                  <div class="stars">
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-empty">★</span>
+                    <span class="rating-text">(4.2)</span>
+                  </div>
+                  <div class="flex-between">
+                    <span class="card-price">$59.99</span>
+                    <button class="btn btn-primary btn-sm" title="Add to cart">
+                      🛒
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <a href="./product.html">
+                  <div class="image-square">
+                    <img
+                      src="https://images.unsplash.com/photo-1709406454144-ebf8352d7031?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+                      alt="Hero Poster Art Print"
+                    />
+                  </div>
+                </a>
+                <div class="card-body">
+                  <p class="card-meta">Attack on Titan • Posters</p>
+                  <a href="./product.html">
+                    <h3 class="card-title">Wall Titan Cinematic Poster</h3>
+                  </a>
+                  <div class="stars">
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-filled">★</span>
+                    <span class="star-empty">★</span>
+                    <span class="rating-text">(4.0)</span>
+                  </div>
+                  <div class="flex-between">
+                    <span class="card-price">$19.99</span>
+                    <button class="btn btn-primary btn-sm" title="Add to cart">
+                      🛒
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Empty state example (kept commented) -->
+            <!--
+            <div class="text-center mt-8">
+              <p class="text-2xl muted">No products found</p>
+              <p class="muted-sm mt-2">Try adjusting your filters</p>
+            </div>
+            -->
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
+
